@@ -16,7 +16,7 @@
 
 ![](https://github.com/Harish-ragav17/73772127117-Devops-Assignment-2-Ansible/blob/main/Screenshots/Screenshot%202024-03-10%20191257.png)
 
-## iii) Using multiple items while installing packages
+## iii) Using multiple items while installing packages Syntax
 
 ![](https://github.com/Harish-ragav17/73772127117-Devops-Assignment-2-Ansible/blob/main/Screenshots/Screenshot%202024-03-10%20192603.png)
 
